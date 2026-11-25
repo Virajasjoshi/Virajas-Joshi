@@ -1,0 +1,21 @@
+Part,Value / spec,Package,Per board,For 5 boards,For 10 boards,LCSC ref,Notes
+STM32F072CBT6,"Cortex-M0 MCU, 128 KB flash",LQFP-48 7x7 mm 0.5 mm pitch,1,5,10,C81720,STM32F072C8T6 (64 KB) also fits
+FUSB302BMPX,USB-C PD controller,WQFN-14 2.5x2.5 mm,1,5,10,C132291,Hardest part to solder - needs stencil + hot air
+SY8201,"Buck regulator, 4.5-30 V in",SOT-23-6,1,5,10,C108052,
+USBLC6-4SC6,USB ESD protection,SOT-23-6,1,5,10,C84837,
+USB-C receptacle,16 pin USB 2.0,SMD,1,5,10,C167321,Must match footprint - buy this exact part or pin-compatible
+Inductor,4.7 uH (>=2 A),1210,1,6,12,C86070,
+Capacitor,10 uF 25 V,0805,3,20,35,C15850,Must be 25 V or higher (sees up to 20 V)
+Capacitor,100 nF 50 V,0603,1,10,15,C14663,
+Capacitor,100 nF,0402,7,40,80,C1525,
+Resistor,3.3 k,0402,5,30,60,C25890,
+Resistor,100 k,0402,2,15,25,C25741,
+Resistor,22.1 k (1%),0402,1,10,15,C25768,Sets 3.3 V output with 100 k - use 1% part
+Resistor,100 ohm,0402,1,10,15,C25076,
+Resistor,0 ohm,0402,2,15,25,C17168,
+LED,Red,0603,1,6,12,C2286,
+LED,Green,0603,1,6,12,C72043,
+Push button,PTS810 type,SMD 4.2x3.2 mm,1,6,12,C127488,DFU / boot button
+Pin header,"1x15, 2.54 mm",Through-hole,2,10,20,-,Optional - only if you want breadboard pins
+Pin header,"1x4, 2.54 mm right-angle",Through-hole,1,5,10,-,Optional - SWD header
+Do not fit,R1 and R2,0402,0,0,0,-,Leave empty
