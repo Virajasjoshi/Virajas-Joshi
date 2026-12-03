@@ -1,0 +1,21 @@
+Line,Designator,Part,Manufacturer part number / spec,Package,Per board,Buy for 5 boards,Where to buy (India),Notes
+1,U2,Microcontroller,STM32F072CBT6 (or STM32F072C8T6),LQFP-48 7x7 mm 0.5 mm pitch,1,6,"Mouser India, DigiKey India, element14 India, LCSC",Critical. Buy 1 spare
+2,U4,USB-C PD controller,FUSB302BMPX (onsemi),WQFN-14 2.5x2.5 mm,1,7,"Mouser India, DigiKey India, LCSC",Critical. Hardest to solder - buy 2 spares
+3,U3,Buck regulator 3.3 V,SY8201ABC (Silergy),SOT-23-6,1,6,"LCSC (main source), element14",Hard to find in India - LCSC C108052. Check pinout before using a substitute
+4,U1,USB ESD protection,USBLC6-4SC6 (STMicroelectronics),SOT-23-6,1,6,"Mouser India, DigiKey India, LCSC",
+5,J1,USB-C receptacle 16 pin (USB 2.0),Must match LCSC C167321 footprint,SMD mid-mount / top-mount,1,7,LCSC (exact part C167321),Buy the exact LCSC part - other USB-C connectors may not fit the footprint
+6,L1,Inductor 4.7 uH,"4.7 uH, >=2 A saturation, shielded",1210 (3.2x2.5 mm),1,6,"LCSC C86070, Mouser, DigiKey",
+7,"C1,C4,C11",Capacitor 10 uF,"10 uF, 25 V or higher, X5R/X7R",0805,3,20,"Robu, Evelta, LCSC, Mouser",Must be rated 25 V+ (sees up to 20 V)
+8,C2,Capacitor 100 nF,"100 nF, 50 V, X7R",0603,1,10,"Robu, Evelta, LCSC",
+9,"C3,C5-C10",Capacitor 100 nF,"100 nF, 16 V or higher, X7R",0402,7,50,"Robu, Evelta, LCSC",Buy a strip of 50-100
+10,"R3,R4,R5,R10,R11",Resistor 3.3 k,"3.3 kΩ 1% 1/16 W",0402,5,30,"Robu, Evelta, LCSC",
+11,"R6,R12",Resistor 100 k,"100 kΩ 1% 1/16 W",0402,2,20,"Robu, Evelta, LCSC",R6 sets the 3.3 V output - must be 100k
+12,R7,Resistor 22.1 k,"22.1 kΩ 1% 1/16 W",0402,1,10,"LCSC C25768, Mouser",R7 sets the 3.3 V output - must be 22.1k 1% (22k 1% also OK)
+13,R13,Resistor 100 Ω,"100 Ω 1% 1/16 W",0402,1,10,"Robu, Evelta, LCSC",
+14,"R8,R9",Resistor 0 Ω,"0 Ω jumper",0402,2,20,"Robu, Evelta, LCSC",
+15,D1,LED red,Red LED,0603,1,10,"Robu, Evelta, LCSC",Check polarity mark when soldering
+16,D2,LED green,Green LED,0603,1,10,"Robu, Evelta, LCSC",Check polarity mark when soldering
+17,SW1,Push button,C&K PTS810 series (or LCSC C127488),SMD 4.2x3.2 mm,1,7,"LCSC, Mouser, DigiKey",DFU/boot button
+18,J3 J4,Pin header 1x15,"2.54 mm male, straight",Through-hole,2,10,"Robu, any local shop",Optional
+19,J5,Pin header 1x4 right-angle,"2.54 mm male, right-angle",Through-hole,1,5,"Robu, any local shop",Optional (SWD)
+20,"R1,R2",Do not fit,-,0402,0,0,-,Leave empty

@@ -18,6 +18,8 @@ Original design by Jana Marie Hemsing: **https://github.com/Jana-Marie/OtterPill
   OtterPill-pick-and-place-top.csv <- component positions, top side only
   OtterPill-schematic.pdf          <- schematic, for checking parts and polarity
   shopping-list.csv                <- parts to buy for 1 / 5 / 10 boards
+  procurement-BOM.csv              <- purchase list with part numbers and India sources
+  SOLDERING-KIT.md                 <- tools needed for hand assembly
 pinout.png                         <- pin diagram
 LICENSE.md                         <- CERN-OHL-S v2
 ```
